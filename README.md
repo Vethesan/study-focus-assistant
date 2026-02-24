@@ -22,7 +22,7 @@ I wanted a small but practical project to practice building something useful for
 
 \- Task breakdown suggestions
 
-\- Focus timer (Pomodoro-style)
+\- Focus timer (Pomodoro style)
 
 \- Session logging to a text file
 
